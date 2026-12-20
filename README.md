@@ -4,70 +4,46 @@
 </picture>
 
 <p align="center">
-  <strong>Software developer · Founder of <a href="https://github.com/DyPlugin">Dynasty Plugins</a> · Türkiye</strong>
+  <a href="https://clw.bio/">clw.bio</a> · <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="README.tr.md">Türkçe</a>
 </p>
 
-<p align="center">
-  <a href="https://clw.bio/"><img src="https://img.shields.io/badge/Links-clw.bio-345ad4?style=flat-square" alt="Claw's website and links"></a>
-  <a href="https://dynastyplugins.com"><img src="https://img.shields.io/badge/Building-Dynasty_Plugins-202938?style=flat-square" alt="Dynasty Plugins website"></a>
-  <a href="https://discord.gg/dyhub"><img src="https://img.shields.io/badge/Community-DyHub-5865f2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="DyHub Discord community"></a>
-  <a href="https://modrinth.com/organization/dyplugin"><img src="https://img.shields.io/badge/Plugins-Modrinth-1bd96a?style=flat-square&amp;logo=modrinth&amp;logoColor=white" alt="Minecraft plugins on Modrinth"></a>
-</p>
+I'm Claw, a developer from Türkiye. I run [Dynasty Plugins](https://github.com/DyPlugin), where I build Minecraft server plugins, and I write the odd networking or Discord tool when I need one myself. You may also see me as **Claww** on plugin releases.
 
-<p align="center">
-  <a href="#about-me">About</a> · <a href="#selected-projects">Projects</a> · <a href="#connect">Connect</a> · <a href="https://github.com/cl5w/cl5w/blob/main/README.tr.md">Türkçe</a>
-</p>
+Most of my work is in Java. Torvi is written in C# and Go, and the Discord bits are JavaScript and TypeScript.
 
-## Hey, I'm Claw.
+## Torvi
 
-### About me
+<img src="assets/torvi.png" width="250" align="right" alt="Torvi on Windows">
 
-I'm **cl5w**, a software developer from Türkiye and the founder of **[DyPlugin / Dynasty Plugins](https://github.com/DyPlugin)**. You may also see me as **Claww** on plugin releases.
+**[Torvi](https://github.com/cl5w/Torvi)** is a small local proxy that gets around SNI-based DPI blocking, the kind used in Türkiye to block Discord. It splits the TLS ClientHello so the filter can't read the hostname, resolves names over DNS-over-HTTPS and tries a different split if a site still refuses to connect.
 
-I work with **Java, TypeScript, JavaScript, Go and C#**, building Minecraft server plugins, Discord tools, web projects and, lately, a DPI bypass tool for people on censored networks. My focus is practical software with clear configuration and features that solve a specific problem.
+- Windows: a single exe under 200 KB, no installer, no driver, updates itself from GitHub releases
+- Linux: a static binary for amd64 and arm64
+- Android: a local VPN, with per-app selection
+- MIT licensed, builds on GitHub Actions
 
-At Dynasty Plugins, that means helping server owners protect their worlds, give players useful teleportation tools and connect their Minecraft and Discord communities.
+[Download](https://github.com/cl5w/Torvi/releases/latest) · [Source](https://github.com/cl5w/Torvi)
 
-### What I work with
+<br clear="right">
 
-<p>
-  <img src="https://img.shields.io/badge/Java-345ad4?style=flat-square" alt="Java">
-  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=202020" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Go-00add8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/C%23-512bd4?style=flat-square" alt="C#">
-  <img src="https://img.shields.io/badge/Gradle-02303a?style=flat-square&amp;logo=gradle&amp;logoColor=white" alt="Gradle">
-  <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
-</p>
+## Minecraft plugins
 
-**Minecraft plugins** · **Discord integrations and automation** · **Networking tools** · **Web development**
+All of these are under [DyPlugin](https://github.com/DyPlugin) and published on [Modrinth](https://modrinth.com/organization/dyplugin).
 
-## Selected projects
-
-| Project | What it does |
+| Plugin | |
 | --- | --- |
-| **[DyClaim](https://github.com/DyPlugin/DyClaim)** | Chunk-based land protection with trust, ownership management and optional economy features. |
-| **[DyRTP](https://github.com/DyPlugin/DyRTP)** | Random teleportation with destination safety checks, world profiles and biome selection. |
-| **[DyDiscord](https://github.com/DyPlugin/DyDiscord)** | Connects Minecraft and Discord through account linking, chat, roles and server updates. |
-| **[DyHomes](https://github.com/DyPlugin/DyHomes)** | Homes, warps and spawn with rank limits, DyClaim trust integration and Folia support. |
-| **[Role Copy Bot](https://github.com/cl5w/discordRoleCopyBot)** | A JavaScript Discord bot for copying a selected range of roles between servers. |
+| [DyClaim](https://github.com/DyPlugin/DyClaim) | Chunk claiming and land protection, with trust levels and optional economy. The base the other plugins hook into. |
+| [DyMarket](https://github.com/DyPlugin/DyMarket) | Multi-currency economy with a Vault provider, an auction house, a web-store credits bridge and land sale and rent on top of DyClaim. One SQLite file, no database server. |
+| [DyHomes](https://github.com/DyPlugin/DyHomes) | Homes, warps and spawn with rank limits, safe teleports, DyClaim trust and Folia support. |
+| [DyRTP](https://github.com/DyPlugin/DyRTP) | Random teleport with destination safety checks, world profiles, biome selection and claim awareness. |
+| [DyDiscord](https://github.com/DyPlugin/DyDiscord) | Links a Minecraft server with Discord through your own bot: account linking, chat bridge, role sync and server updates. |
 
-<img src="assets/torvi.png" width="300" alt="Torvi on Windows">
+Each repository has its own docs for supported server versions, configuration and license.
 
-Explore the Minecraft collection at **[dynastyplugins.com](https://dynastyplugins.com)** or browse the source at **[github.com/DyPlugin](https://github.com/DyPlugin)**. Platform support, downloads and license terms are documented in each project's repository.
+## Other
 
-## Connect
+- [Role Copy Bot](https://github.com/cl5w/discordRoleCopyBot): copies a chosen range of roles from one Discord server to another.
 
-- **Personal website:** [clw.bio](https://clw.bio/)
-- **Dynasty Plugins:** [dynastyplugins.com](https://dynastyplugins.com)
-- **Community and plugin support:** [DyHub on Discord](https://discord.gg/dyhub)
-- **Minecraft downloads:** [DyPlugin on Modrinth](https://modrinth.com/organization/dyplugin)
-- **Bugs and feature requests:** open an issue in the relevant [DyPlugin repository](https://github.com/orgs/DyPlugin/repositories).
+## Contact
 
-For code contributions, read the project's README and license first. Clear bug reports, useful translations and focused improvements are always appreciated.
-
----
-
-<p align="center">
-  <a href="https://clw.bio/">Claw / cl5w</a> · Building <a href="https://github.com/DyPlugin">Dynasty Plugins</a>
-</p>
+Plugin support and questions go to [DyHub on Discord](https://discord.gg/dyhub). Bugs and feature requests are best as an issue in the project's repository.

@@ -4,55 +4,46 @@
 </picture>
 
 <p align="center">
-  <strong>Yazılım geliştirici · <a href="https://github.com/DyPlugin">Dynasty Plugins</a> kurucusu · Türkiye</strong>
+  <a href="https://clw.bio/">clw.bio</a> · <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="README.md">English</a>
 </p>
 
-<p align="center">
-  <a href="https://clw.bio/">Kişisel sitem</a> · <a href="https://dynastyplugins.com">Dynasty Plugins</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="https://github.com/cl5w/cl5w/blob/main/README.md">English</a>
-</p>
+Ben Claw, Türkiye'den bir geliştiriciyim. Minecraft sunucu eklentileri geliştirdiğim [Dynasty Plugins](https://github.com/DyPlugin)'i yürütüyorum, kendim ihtiyaç duydukça da ağ ve Discord araçları yazıyorum. Eklenti sürümlerinde **Claww** adıyla da karşılaşabilirsiniz.
 
-## Merhaba, ben Claw.
+İşlerimin çoğu Java ile. Torvi C# ve Go ile yazıldı, Discord tarafı ise JavaScript ve TypeScript.
 
-### Hakkımda
+## Torvi
 
-Ben **cl5w**, Türkiye'den bir yazılım geliştirici ve **[DyPlugin / Dynasty Plugins](https://github.com/DyPlugin)** kurucusuyum. Eklenti sürümlerinde **Claww** adını da görebilirsin.
+<img src="assets/torvi.png" width="250" align="right" alt="Torvi, Windows">
 
-**Java, TypeScript, JavaScript, Go ve C#** ile Minecraft sunucu eklentileri, Discord araçları ve web projeleri geliştiriyorum. Son zamanlarda engelli ağlardaki insanlar için bir DPI aşma aracı üzerinde çalışıyorum. Anlaşılır ayarlara sahip, belirli bir ihtiyacı karşılayan kullanışlı yazılımlara odaklanıyorum.
+**[Torvi](https://github.com/cl5w/Torvi)**, Türkiye'de Discord'u engellemek için kullanılan türden SNI tabanlı DPI engellerini aşan küçük bir yerel proxy. TLS ClientHello paketini bölerek filtrenin alan adını okumasını engeller, adları DNS-over-HTTPS ile çözer ve bir site yine de bağlanmazsa farklı bir bölme yöntemi dener.
 
-Dynasty Plugins'te sunucu sahiplerinin dünyalarını korumasına, oyuncularına kullanışlı ışınlanma araçları sunmasına ve Minecraft ile Discord topluluklarını bir araya getirmesine yardımcı oluyorum.
+- Windows: kurulum ve sürücü gerektirmeyen 200 KB'ın altında tek bir exe, GitHub sürümlerinden kendini günceller
+- Linux: amd64 ve arm64 için statik bir dosya
+- Android: uygulama seçimi yapılabilen yerel bir VPN
+- MIT lisanslı, GitHub Actions üzerinde derlenir
 
-### Kullandığım teknolojiler
+[İndir](https://github.com/cl5w/Torvi/releases/latest) · [Kaynak kod](https://github.com/cl5w/Torvi)
 
-**Java** · **TypeScript** · **JavaScript** · **Go** · **C#** · **Gradle** · **Git**
+<br clear="right">
 
-Minecraft eklentileri, Discord entegrasyonları ve otomasyonları, ağ araçları, web geliştirme.
+## Minecraft eklentileri
 
-## Öne çıkan projeler
+Hepsi [DyPlugin](https://github.com/DyPlugin) altında ve [Modrinth](https://modrinth.com/organization/dyplugin) üzerinde yayında.
 
-| Proje | Ne yapar? |
+| Eklenti | |
 | --- | --- |
-| **[DyClaim](https://github.com/DyPlugin/DyClaim)** | Güven, sahiplik yönetimi ve isteğe bağlı ekonomi özellikleriyle chunk tabanlı arazi koruması. |
-| **[DyRTP](https://github.com/DyPlugin/DyRTP)** | Güvenli hedef kontrolleri, dünya profilleri ve biyom seçimiyle rastgele ışınlanma. |
-| **[DyDiscord](https://github.com/DyPlugin/DyDiscord)** | Hesap eşleştirme, sohbet, roller ve sunucu durumu üzerinden Minecraft ile Discord'u bağlar. |
-| **[DyHomes](https://github.com/DyPlugin/DyHomes)** | Rütbe limitleri, DyClaim güven entegrasyonu ve Folia desteğiyle evler, warplar ve doğma noktası. |
-| **[Role Copy Bot](https://github.com/cl5w/discordRoleCopyBot)** | Discord sunucuları arasında seçilen bir rol aralığını kopyalayan JavaScript botu. |
+| [DyClaim](https://github.com/DyPlugin/DyClaim) | Güven seviyeleri ve isteğe bağlı ekonomiyle chunk tabanlı arazi koruması. Diğer eklentilerin bağlandığı temel. |
+| [DyMarket](https://github.com/DyPlugin/DyMarket) | Vault desteği olan çok para birimli ekonomi, açık artırma evi, web mağazası kredi köprüsü ve DyClaim üzerinden arazi satışı ve kiralama. Tek bir SQLite dosyası, veritabanı sunucusu gerekmez. |
+| [DyHomes](https://github.com/DyPlugin/DyHomes) | Rütbe limitli evler, warplar ve doğma noktası; güvenli ışınlanma, DyClaim güven entegrasyonu ve Folia desteği. |
+| [DyRTP](https://github.com/DyPlugin/DyRTP) | Güvenli hedef kontrolleri, dünya profilleri, biyom seçimi ve arazi farkındalığıyla rastgele ışınlanma. |
+| [DyDiscord](https://github.com/DyPlugin/DyDiscord) | Kendi botunuz üzerinden Minecraft sunucusunu Discord'a bağlar: hesap eşleştirme, sohbet köprüsü, rol eşitleme ve sunucu bildirimleri. |
 
-<img src="assets/torvi.png" width="300" alt="Torvi, Windows">
+Desteklenen sunucu sürümleri, ayarlar ve lisans her projenin kendi deposunda yazıyor.
 
-Minecraft projelerimi **[dynastyplugins.com](https://dynastyplugins.com)** adresinde, kaynak kodlarını **[github.com/DyPlugin](https://github.com/DyPlugin)** sayfasında bulabilirsin. Platform desteği, indirmeler ve lisans koşulları her projenin kendi deposunda açıklanır.
+## Diğer
 
-## Bağlantılar
+- [Role Copy Bot](https://github.com/cl5w/discordRoleCopyBot): seçilen rol aralığını bir Discord sunucusundan diğerine kopyalar.
 
-- **Kişisel web sitem:** [clw.bio](https://clw.bio/)
-- **Dynasty Plugins:** [dynastyplugins.com](https://dynastyplugins.com)
-- **Topluluk ve eklenti desteği:** [DyHub Discord](https://discord.gg/dyhub)
-- **Minecraft indirmeleri:** [Modrinth'te DyPlugin](https://modrinth.com/organization/dyplugin)
-- **Hata ve özellik önerileri:** ilgili [DyPlugin deposunda](https://github.com/orgs/DyPlugin/repositories) issue açabilirsin.
+## İletişim
 
-Kod katkısı yapmadan önce projenin README dosyasını ve lisansını oku. Açık hata bildirimleri, faydalı çeviriler ve belirli bir konuya odaklanan iyileştirmeler gönderebilirsin.
-
----
-
-<p align="center">
-  <a href="https://clw.bio/">Claw / cl5w</a> · <a href="https://github.com/DyPlugin">Dynasty Plugins</a> geliştiricisi
-</p>
+Eklenti desteği ve sorular için [DyHub Discord](https://discord.gg/dyhub) sunucusuna gelebilirsiniz. Hata ve özellik istekleri için ilgili projenin deposunda issue açmanız en iyisi.
