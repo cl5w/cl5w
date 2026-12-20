@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/cl5w/cl5w/main/assets/banner.svg" alt="Claw / cl5w — Developer and founder of Dynasty Plugins." width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Claw / cl5w" width="100%">
+</picture>
 
 <p align="center">
   <strong>Software developer · Founder of <a href="https://github.com/DyPlugin">Dynasty Plugins</a> · Türkiye</strong>
@@ -23,7 +24,7 @@
 
 I'm **cl5w**, a software developer from Türkiye and the founder of **[DyPlugin / Dynasty Plugins](https://github.com/DyPlugin)**. You may also see me as **Claww** on plugin releases.
 
-I work with **Java, TypeScript and JavaScript**, building Minecraft server plugins, Discord tools and web projects. My focus is practical software with clear configuration and features that solve a specific problem.
+I work with **Java, TypeScript, JavaScript, Go and C#**, building Minecraft server plugins, Discord tools, web projects and, lately, a DPI bypass tool for people on censored networks. My focus is practical software with clear configuration and features that solve a specific problem.
 
 At Dynasty Plugins, that means helping server owners protect their worlds, give players useful teleportation tools and connect their Minecraft and Discord communities.
 
@@ -33,11 +34,13 @@ At Dynasty Plugins, that means helping server owners protect their worlds, give 
   <img src="https://img.shields.io/badge/Java-345ad4?style=flat-square" alt="Java">
   <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&amp;logo=javascript&amp;logoColor=202020" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Go-00add8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/C%23-512bd4?style=flat-square" alt="C#">
   <img src="https://img.shields.io/badge/Gradle-02303a?style=flat-square&amp;logo=gradle&amp;logoColor=white" alt="Gradle">
   <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
 </p>
 
-**Minecraft plugins** · **Discord integrations and automation** · **Web development**
+**Minecraft plugins** · **Discord integrations and automation** · **Networking tools** · **Web development**
 
 ## Selected projects
 
@@ -48,6 +51,8 @@ At Dynasty Plugins, that means helping server owners protect their worlds, give 
 | **[DyDiscord](https://github.com/DyPlugin/DyDiscord)** | Connects Minecraft and Discord through account linking, chat, roles and server updates. |
 | **[DyHomes](https://github.com/DyPlugin/DyHomes)** | Homes, warps and spawn with rank limits, DyClaim trust integration and Folia support. |
 | **[Role Copy Bot](https://github.com/cl5w/discordRoleCopyBot)** | A JavaScript Discord bot for copying a selected range of roles between servers. |
+
+<img src="assets/torvi.png" width="300" alt="Torvi on Windows">
 
 Explore the Minecraft collection at **[dynastyplugins.com](https://dynastyplugins.com)** or browse the source at **[github.com/DyPlugin](https://github.com/DyPlugin)**. Platform support, downloads and license terms are documented in each project's repository.
 

@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/cl5w/cl5w/main/assets/banner.svg" alt="Claw / cl5w — Yazılım geliştirici ve Dynasty Plugins kurucusu." width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Claw / cl5w" width="100%">
+</picture>
 
 <p align="center">
   <strong>Yazılım geliştirici · <a href="https://github.com/DyPlugin">Dynasty Plugins</a> kurucusu · Türkiye</strong>
@@ -16,15 +17,15 @@
 
 Ben **cl5w**, Türkiye'den bir yazılım geliştirici ve **[DyPlugin / Dynasty Plugins](https://github.com/DyPlugin)** kurucusuyum. Eklenti sürümlerinde **Claww** adını da görebilirsin.
 
-**Java, TypeScript ve JavaScript** ile Minecraft sunucu eklentileri, Discord araçları ve web projeleri geliştiriyorum. Anlaşılır ayarlara sahip, belirli bir ihtiyacı karşılayan kullanışlı yazılımlara odaklanıyorum.
+**Java, TypeScript, JavaScript, Go ve C#** ile Minecraft sunucu eklentileri, Discord araçları ve web projeleri geliştiriyorum. Son zamanlarda engelli ağlardaki insanlar için bir DPI aşma aracı üzerinde çalışıyorum. Anlaşılır ayarlara sahip, belirli bir ihtiyacı karşılayan kullanışlı yazılımlara odaklanıyorum.
 
 Dynasty Plugins'te sunucu sahiplerinin dünyalarını korumasına, oyuncularına kullanışlı ışınlanma araçları sunmasına ve Minecraft ile Discord topluluklarını bir araya getirmesine yardımcı oluyorum.
 
 ### Kullandığım teknolojiler
 
-**Java** · **TypeScript** · **JavaScript** · **Gradle** · **Git**
+**Java** · **TypeScript** · **JavaScript** · **Go** · **C#** · **Gradle** · **Git**
 
-Minecraft eklentileri, Discord entegrasyonları ve otomasyonları, web geliştirme.
+Minecraft eklentileri, Discord entegrasyonları ve otomasyonları, ağ araçları, web geliştirme.
 
 ## Öne çıkan projeler
 
@@ -35,6 +36,8 @@ Minecraft eklentileri, Discord entegrasyonları ve otomasyonları, web geliştir
 | **[DyDiscord](https://github.com/DyPlugin/DyDiscord)** | Hesap eşleştirme, sohbet, roller ve sunucu durumu üzerinden Minecraft ile Discord'u bağlar. |
 | **[DyHomes](https://github.com/DyPlugin/DyHomes)** | Rütbe limitleri, DyClaim güven entegrasyonu ve Folia desteğiyle evler, warplar ve doğma noktası. |
 | **[Role Copy Bot](https://github.com/cl5w/discordRoleCopyBot)** | Discord sunucuları arasında seçilen bir rol aralığını kopyalayan JavaScript botu. |
+
+<img src="assets/torvi.png" width="300" alt="Torvi, Windows">
 
 Minecraft projelerimi **[dynastyplugins.com](https://dynastyplugins.com)** adresinde, kaynak kodlarını **[github.com/DyPlugin](https://github.com/DyPlugin)** sayfasında bulabilirsin. Platform desteği, indirmeler ve lisans koşulları her projenin kendi deposunda açıklanır.
 
