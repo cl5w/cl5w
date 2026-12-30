@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://clw.bio/">clw.bio</a> · <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="README.tr.md">Türkçe</a>
+  <a href="https://clw.bio/">clw.bio</a> · <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://discord.gg/wNCAaDpzve">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="README.tr.md">Türkçe</a>
 </p>
 
 I'm Claw, a developer from Türkiye. I run [Dynasty Plugins](https://github.com/DyPlugin), where I build Minecraft server plugins, and I write the odd networking or Discord tool when I need one myself. You may also see me as **Claww** on plugin releases.
@@ -46,4 +46,4 @@ Each repository has its own docs for supported server versions, configuration an
 
 ## Contact
 
-Plugin support and questions go to [DyHub on Discord](https://discord.gg/dyhub). Bugs and feature requests are best as an issue in the project's repository.
+Plugin support and questions go to [DyHub on Discord](https://discord.gg/wNCAaDpzve). Bugs and feature requests are best as an issue in the project's repository.
