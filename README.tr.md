@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://clw.bio/">clw.bio</a> · <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://discord.gg/dyhub">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="README.md">English</a>
+  <a href="https://clw.bio/">clw.bio</a> · <a href="https://dynastyplugins.com">dynastyplugins.com</a> · <a href="https://discord.gg/wNCAaDpzve">Discord</a> · <a href="https://modrinth.com/organization/dyplugin">Modrinth</a> · <a href="README.md">English</a>
 </p>
 
 Ben Claw, Türkiye'den bir geliştiriciyim. Minecraft sunucu eklentileri geliştirdiğim [Dynasty Plugins](https://github.com/DyPlugin)'i yürütüyorum, kendim ihtiyaç duydukça da ağ ve Discord araçları yazıyorum. Eklenti sürümlerinde **Claww** adıyla da karşılaşabilirsiniz.
@@ -46,4 +46,4 @@ Desteklenen sunucu sürümleri, ayarlar ve lisans her projenin kendi deposunda y
 
 ## İletişim
 
-Eklenti desteği ve sorular için [DyHub Discord](https://discord.gg/dyhub) sunucusuna gelebilirsiniz. Hata ve özellik istekleri için ilgili projenin deposunda issue açmanız en iyisi.
+Eklenti desteği ve sorular için [DyHub Discord](https://discord.gg/wNCAaDpzve) sunucusuna gelebilirsiniz. Hata ve özellik istekleri için ilgili projenin deposunda issue açmanız en iyisi.
